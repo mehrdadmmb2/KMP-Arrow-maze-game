@@ -1,0 +1,6 @@
+{
+  "name": "Arrows Escape",
+  "description": "Minimalist directional logic puzzle escape game with curved grid arrows, shaped boards, and downloadable Kotlin Multiplatform + Jetpack Compose source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
